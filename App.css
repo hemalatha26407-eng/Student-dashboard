@@ -1,0 +1,261 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8fafc;   /* LIGHT BACKGROUND */
+  color: #0f172a;        /* DARK TEXT */
+}
+
+/* App layout */
+.app {
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #ffffff;
+  color: #0f172a;
+  padding: 20px;
+  border-right: 1px solid #e2e8f0;
+}
+
+/* Sidebar items */
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 10px;
+  margin: 5px 0;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.sidebar li:hover {
+  background: #e2e8f0;
+}
+
+/* Dashboard */
+.dashboard {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Cards */
+.card {
+  background: #ffffff;
+  color: #0f172a;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+.attendance-card {
+  text-align: center;
+}
+
+.circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 15px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: conic-gradient(
+    #8b5cf6 0% 75%,
+    #e2e8f0 75% 100%
+  );
+
+  font-size: 20px;
+  font-weight: bold;
+}
+.notes-card input {
+  padding: 8px;
+  width: 70%;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.notes-card button {
+  padding: 8px 10px;
+  margin-left: 5px;
+  background: #8b5cf6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.notes-card ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.notes-card li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px;
+  background: #f1f5f9;
+  margin-top: 5px;
+  border-radius: 6px;
+}
+/* LIGHT MODE default */
+.app {
+  display: flex;
+  background: #f8fafc;
+  color: #0f172a;
+  min-height: 100vh;
+}
+
+/* DARK MODE */
+.app.dark {
+  background: #0f172a;
+  color: white;
+}
+
+/* Toggle button */
+.toggle-btn {
+  margin: 10px;
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  background: #8b5cf6;
+  color: white;
+}
+.app.dark .card {
+  background: #1e293b;
+  color: white;
+}
+
+.app.dark .sidebar {
+  background: #111827;
+  color: white;
+}
+/* default light mode text */
+.title {
+  color: #0f172a;
+}
+
+/* dark mode text fix */
+.app.dark .title {
+  color: white;
+}
+.timetable .grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.timetable .grid div {
+  background: #e2e8f0;
+  padding: 10px;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 14px;
+}
+input {
+  padding: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  margin-right: 5px;
+}
+
+button {
+  padding: 8px 10px;
+  background: #8b5cf6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li button {
+  background: red;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+.toggle-btn {
+  margin: 20px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #8b5cf6;
+  color: white;
+  cursor: pointer;
+}
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+@media (max-width: 768px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+  }
+
+  .cards-container {
+    justify-content: center;
+  }
+}
+body {
+  background: linear-gradient(to right, #0f172a, #1e293b);
+}
+.card {
+  width: 280px;
+  min-height: 180px;
+  padding: 20px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255,255,255,0.1);
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e1b4b,
+    #312e81
+  );
+
+  min-height: 100vh;
+}
